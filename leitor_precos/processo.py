@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Lorena Mattos Machado. Uso restrito a avaliação: ver LICENSE.
+# Copyright (c) 2026 Lorena Mattos Machado Mauro. Uso restrito a avaliação: ver LICENSE.
 """Orquestra as etapas: leitura, segunda leitura, regras e planilha."""
 import logging
 from collections import Counter

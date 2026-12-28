@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Lorena Mattos Machado. Uso restrito a avaliação: ver LICENSE.
+# Copyright (c) 2026 Lorena Mattos Machado Mauro. Uso restrito a avaliação: ver LICENSE.
 """Do PDF do case ao CSV de carga, comparado com um gabarito montado fora do projeto."""
 import csv
 from datetime import datetime

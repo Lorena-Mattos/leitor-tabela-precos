@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Lorena Mattos Machado. Uso restrito a avaliação: ver LICENSE.
+# Copyright (c) 2026 Lorena Mattos Machado Mauro. Uso restrito a avaliação: ver LICENSE.
 """Peças compartilhadas: PDFs fictícios gerados na hora, em layouts diferentes do PDF do case."""
 from collections.abc import Callable
 from datetime import date

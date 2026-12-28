@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Lorena Mattos Machado. Uso restrito a avaliação: ver LICENSE.
+# Copyright (c) 2026 Lorena Mattos Machado Mauro. Uso restrito a avaliação: ver LICENSE.
 """Gera a planilha: Preços, Conferência, Condições e Resumo."""
 from collections import Counter
 from dataclasses import dataclass

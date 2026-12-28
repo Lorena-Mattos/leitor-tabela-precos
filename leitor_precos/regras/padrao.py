@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Lorena Mattos Machado. Uso restrito a avaliação: ver LICENSE.
+# Copyright (c) 2026 Lorena Mattos Machado Mauro. Uso restrito a avaliação: ver LICENSE.
 """Acha preço que foge do padrão da própria tabela.
 
 Numa tabela de móveis, a diferença entre um tecido e outro é parecida em todos os

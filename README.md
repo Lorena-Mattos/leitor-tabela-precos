@@ -236,7 +236,7 @@ Para repetir a mutação, em Linux ou macOS: `pip install mutmut==3.10.0` e `mut
 
 ## Licença
 
-Copyright (c) 2026 Lorena Mattos Machado. Todos os direitos reservados.
+Copyright (c) 2026 Lorena Mattos Machado Mauro. Todos os direitos reservados.
 
 O uso é permitido apenas para avaliar a candidatura da autora no processo seletivo. Uso em operação, cópia, adaptação
 ou distribuição dependem de autorização por escrito. Os termos completos estão na [LICENSE](LICENSE).

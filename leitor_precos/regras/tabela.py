@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Lorena Mattos Machado. Uso restrito a avaliação: ver LICENSE.
+# Copyright (c) 2026 Lorena Mattos Machado Mauro. Uso restrito a avaliação: ver LICENSE.
 """Transforma a leitura da IA em linhas de preço, com a situação de cada uma.
 
 Princípio: o código nunca conserta um preço sozinho. Ou o documento manda (errata,

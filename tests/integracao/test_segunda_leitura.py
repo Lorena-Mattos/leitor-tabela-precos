@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Lorena Mattos Machado. Uso restrito a avaliação: ver LICENSE.
+# Copyright (c) 2026 Lorena Mattos Machado Mauro. Uso restrito a avaliação: ver LICENSE.
 """A segunda leitura precisa aceitar a leitura certa e acusar cada tipo de erro da IA."""
 import pytesseract
 import pytest

@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Lorena Mattos Machado. Uso restrito a avaliação: ver LICENSE.
+# Copyright (c) 2026 Lorena Mattos Machado Mauro. Uso restrito a avaliação: ver LICENSE.
 """Contrato da leitura: o formato que a IA é obrigada a devolver.
 
 A IA copia os preços como TEXTO, do jeito que estão impressos. Quem converte

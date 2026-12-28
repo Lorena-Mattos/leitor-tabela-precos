@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Lorena Mattos Machado. Uso restrito a avaliação: ver LICENSE.
+# Copyright (c) 2026 Lorena Mattos Machado Mauro. Uso restrito a avaliação: ver LICENSE.
 """O leitor conversa com um servidor HTTP local que imita a API. A biblioteca oficial roda de verdade."""
 import base64
 import json

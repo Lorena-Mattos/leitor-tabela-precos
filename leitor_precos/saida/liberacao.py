@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Lorena Mattos Machado. Uso restrito a avaliação: ver LICENSE.
+# Copyright (c) 2026 Lorena Mattos Machado Mauro. Uso restrito a avaliação: ver LICENSE.
 """Porta de saída: só gera o arquivo de carga quando uma pessoa decidiu todas as pendências."""
 import csv
 from datetime import date, datetime
