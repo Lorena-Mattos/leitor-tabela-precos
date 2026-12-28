@@ -1,0 +1,42 @@
+LICENÇA DE USO RESTRITO PARA AVALIAÇÃO EM PROCESSO SELETIVO
+
+Copyright (c) 2026 Lorena Mattos Machado. Todos os direitos reservados.
+
+1. Objeto
+   Esta licença cobre o código-fonte, os testes, a documentação e os demais
+   arquivos deste repositório ("Projeto"), criados pela autora como resposta a um
+   case técnico de processo seletivo. Ela não cobre o PDF de exemplo na pasta
+   entrada/, que pertence a quem forneceu o case.
+
+2. O que é permitido
+   A empresa que recebeu este Projeto da autora pode ler, baixar e executar o
+   código com um único fim: avaliar a candidatura da autora no processo seletivo.
+
+3. O que não é permitido sem autorização prévia e por escrito da autora
+   a) usar o Projeto, no todo ou em parte, em produção, em operação interna, em
+      piloto ou em produto;
+   b) copiar, adaptar, traduzir ou incorporar trechos do Projeto em outro software;
+   c) distribuir, publicar, sublicenciar, vender ou ceder o Projeto a terceiros;
+   d) remover ou alterar avisos de autoria.
+
+4. Sem transferência de direitos
+   O envio do Projeto não transfere direitos autorais nem patrimoniais e não
+   autoriza uso futuro, seja qual for o resultado do processo seletivo.
+
+5. Fim do uso
+   A permissão do item 2 termina junto com o processo seletivo. Depois disso, as
+   cópias devem ser apagadas, salvo acordo por escrito com a autora.
+
+6. Componentes de terceiros
+   As bibliotecas listadas em requirements.txt e requirements-dev.txt seguem as
+   licenças dos respectivos autores.
+
+7. Garantia
+   O Projeto é um protótipo, entregue no estado em que se encontra, sem garantia.
+   A autora não responde por decisões comerciais tomadas com base nos preços lidos.
+
+8. Legislação
+   Aplicam-se as leis brasileiras, em especial a Lei nº 9.609/1998 (programa de
+   computador) e a Lei nº 9.610/1998 (direitos autorais).
+
+Pedidos de licença comercial devem ser feitos diretamente à autora.

@@ -1,0 +1,32 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "--strict-markers --strict-config"
+xfail_strict = true
+filterwarnings = ["error::DeprecationWarning:leitor_precos"]
+
+[tool.coverage.run]
+source = ["leitor_precos", "main"]
+branch = true
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "PT", "RET", "S", "DTZ"]
+ignore = [
+    "S101",   # assert é o padrão do pytest
+    "DTZ005", # horário local é o que a equipe usa
+    "DTZ011",
+    "UP045",  # Optional deixa o contrato mais legível para quem não é da área
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S105", "S106", "PT006"]
+
+[tool.mutmut]
+# Só os módulos que decidem preço. Log e formatação de célula ficam fora.
+source_paths = ["leitor_precos"]
+only_mutate = ["leitor_precos/regras/*", "leitor_precos/leitura/*", "leitor_precos/saida/liberacao.py"]
+also_copy = ["config", "main.py", "entrada", "respostas", "tests"]
